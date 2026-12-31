@@ -1,0 +1,59 @@
+split,dataset,unit,video,group,frames,inputs,withheld
+dev,replica,room_0,rendered,room_0,9,0 2 4 6 8,1 3 5 7
+dev,replica,room_1,rendered,room_1,9,0 2 4 6 8,1 3 5 7
+dev,replica,room_2,rendered,room_2,9,0 2 4 6 8,1 3 5 7
+dev,replica,office_0,rendered,office_0,9,0 2 4 6 8,1 3 5 7
+dev,replica,office_1,rendered,office_1,9,0 2 4 6 8,1 3 5 7
+dev,replica,office_2,rendered,office_2,9,0 2 4 6 8,1 3 5 7
+dev,seven,office,office_seq-01,office,40,4 12 20 28 36,8 16 24 32
+dev,seven,pumpkin,pumpkin_seq-01,pumpkin,40,4 12 20 28 36,8 16 24 32
+dev,seven,redkitchen,redkitchen_seq-01,redkitchen,40,4 12 20 28 36,8 16 24 32
+dev,sixth,ddc737a5-765b-241a-9cd2-c6e7a89aa43d,ddc737a5-765b-241a-9cd2-c6e7a89aa43d,ddc737a5-765b-241a-9cd2-c6e7a89aa43d,162,41 61 81 101 121,51 71 91 111
+dev,sixth,cdcaf5c1-ddd8-2ed6-9553-bcaa06ad43da,cdcaf5c1-ddd8-2ed6-9553-bcaa06ad43da,cdcaf5c1-ddd8-2ed6-9553-bcaa06ad43da,496,208 228 248 268 288,218 238 258 278
+dev,sixth,95be45db-a558-22da-9eac-5cea5debfcd8,95be45db-a558-22da-9eac-5cea5debfcd8,95be45db-a558-22da-9eac-5cea5debfcd8,211,65 85 105 125 145,75 95 115 135
+confirm,replica,apartment_0,rendered,apartment_0,9,0 2 4 6 8,1 3 5 7
+confirm,replica,apartment_1,rendered,apartment_1,9,0 2 4 6 8,1 3 5 7
+confirm,replica,apartment_2,rendered,apartment_2,9,0 2 4 6 8,1 3 5 7
+confirm,replica,frl_apartment_0,rendered,frl_apartment,9,0 2 4 6 8,1 3 5 7
+confirm,replica,frl_apartment_1,rendered,frl_apartment,9,0 2 4 6 8,1 3 5 7
+confirm,replica,frl_apartment_2,rendered,frl_apartment,9,0 2 4 6 8,1 3 5 7
+confirm,replica,frl_apartment_3,rendered,frl_apartment,9,0 2 4 6 8,1 3 5 7
+confirm,replica,frl_apartment_4,rendered,frl_apartment,9,0 2 4 6 8,1 3 5 7
+confirm,replica,frl_apartment_5,rendered,frl_apartment,9,0 2 4 6 8,1 3 5 7
+confirm,replica,hotel_0,rendered,hotel_0,9,0 2 4 6 8,1 3 5 7
+confirm,replica,office_3,rendered,office_3,9,0 2 4 6 8,1 3 5 7
+confirm,replica,office_4,rendered,office_4,9,0 2 4 6 8,1 3 5 7
+confirm,sixth,baf0a8f0-26d4-2033-8948-52ae41fdd30f,baf0a8f0-26d4-2033-8948-52ae41fdd30f,baf0a8f0-26d4-2033-8948-52ae41fdd30f,435,177 197 217 237 257,187 207 227 247
+confirm,sixth,4acaebba-6c10-2a2a-8650-34c2f160db99,4acaebba-6c10-2a2a-8650-34c2f160db99,4acaebba-6c10-2a2a-8650-34c2f160db99,668,294 314 334 354 374,304 324 344 364
+confirm,sixth,c7895f46-339c-2d13-81c6-395674134ef2,c7895f46-339c-2d13-81c6-395674134ef2,c7895f46-339c-2d13-81c6-395674134ef2,148,34 54 74 94 114,44 64 84 104
+confirm,sixth,b8837e34-57ec-29c6-8b50-775098de406a,b8837e34-57ec-29c6-8b50-775098de406a,b8837e34-57ec-29c6-8b50-775098de406a,106,13 33 53 73 93,23 43 63 83
+confirm,sixth,77361fd0-d054-2a22-8b5a-9d2acada2031,77361fd0-d054-2a22-8b5a-9d2acada2031,77361fd0-d054-2a22-8b5a-9d2acada2031,82,1 21 41 61 81,11 31 51 71
+confirm,sixth,d7d40d39-7a5d-2b36-972e-a7c800ca7bbf,d7d40d39-7a5d-2b36-972e-a7c800ca7bbf,d7d40d39-7a5d-2b36-972e-a7c800ca7bbf,201,60 80 100 120 140,70 90 110 130
+confirm,sixth,ddc737ad-765b-241a-9d9f-1f19fab18318,ddc737ad-765b-241a-9d9f-1f19fab18318,ddc737ad-765b-241a-9d9f-1f19fab18318,172,46 66 86 106 126,56 76 96 116
+confirm,sixth,20c993af-698f-29c5-84b2-972451f94cfb,20c993af-698f-29c5-84b2-972451f94cfb,20c993af-698f-29c5-84b2-972451f94cfb,363,141 161 181 201 221,151 171 191 211
+confirm,sixth,8eabc42c-5af7-2f32-87c4-bf646779aa62,8eabc42c-5af7-2f32-87c4-bf646779aa62,8eabc42c-5af7-2f32-87c4-bf646779aa62,296,108 128 148 168 188,118 138 158 178
+confirm,sixth,02b33dfb-be2b-2d54-92d2-cd012b2b3c40,02b33dfb-be2b-2d54-92d2-cd012b2b3c40,02b33dfb-be2b-2d54-92d2-cd012b2b3c40,143,31 51 71 91 111,41 61 81 101
+confirm,sixth,6bde60a9-9162-246f-8f1a-2441db12c4d1,6bde60a9-9162-246f-8f1a-2441db12c4d1,6bde60a9-9162-246f-8f1a-2441db12c4d1,214,67 87 107 127 147,77 97 117 137
+confirm,sixth,6a36054b-fa53-2915-946e-4ec15f811f6e,6a36054b-fa53-2915-946e-4ec15f811f6e,6a36054b-fa53-2915-946e-4ec15f811f6e,29,2 8 14 20 26,5 11 17 23
+confirm,rgbd,rgbd-scenes-v2-scene_01,rgbd-scenes-v2-scene_01_00,rgbd-scenes-v2-scene_01,35,1 9 17 25 33,5 13 21 29
+confirm,rgbd,rgbd-scenes-v2-scene_02,rgbd-scenes-v2-scene_02_00,rgbd-scenes-v2-scene_02,33,0 8 16 24 32,4 12 20 28
+confirm,rgbd,rgbd-scenes-v2-scene_03,rgbd-scenes-v2-scene_03_00,rgbd-scenes-v2-scene_03,34,1 9 17 25 33,5 13 21 29
+confirm,rgbd,rgbd-scenes-v2-scene_04,rgbd-scenes-v2-scene_04_00,rgbd-scenes-v2-scene_04,34,1 9 17 25 33,5 13 21 29
+confirm,rgbd,rgbd-scenes-v2-scene_05,rgbd-scenes-v2-scene_05_00,rgbd-scenes-v2-scene_05,45,2 12 22 32 42,7 17 27 37
+confirm,rgbd,rgbd-scenes-v2-scene_06,rgbd-scenes-v2-scene_06_00,rgbd-scenes-v2-scene_06,41,0 10 20 30 40,5 15 25 35
+confirm,rgbd,rgbd-scenes-v2-scene_07,rgbd-scenes-v2-scene_07_00,rgbd-scenes-v2-scene_07,37,2 10 18 26 34,6 14 22 30
+confirm,rgbd,rgbd-scenes-v2-scene_08,rgbd-scenes-v2-scene_08_00,rgbd-scenes-v2-scene_08,37,2 10 18 26 34,6 14 22 30
+confirm,rgbd,rgbd-scenes-v2-scene_09,rgbd-scenes-v2-scene_09_00,rgbd-scenes-v2-scene_09,29,2 8 14 20 26,5 11 17 23
+confirm,rgbd,rgbd-scenes-v2-scene_10,rgbd-scenes-v2-scene_10_00,rgbd-scenes-v2-scene_10,28,2 8 14 20 26,5 11 17 23
+dense,replica,room_1,rendered,room_1,9,0 2 4 6 8,1 3 5 7
+dense,replica,office_0,rendered,office_0,9,0 2 4 6 8,1 3 5 7
+dense,replica,room_2,rendered,room_2,9,0 2 4 6 8,1 3 5 7
+dense,seven,office,office_seq-01,office,40,4 12 20 28 36,8 16 24 32
+dense,seven,pumpkin,pumpkin_seq-01,pumpkin,40,4 12 20 28 36,8 16 24 32
+dense,seven,redkitchen,redkitchen_seq-01,redkitchen,40,4 12 20 28 36,8 16 24 32
+diagnostic,shape,plate20,rendered,plate20,10,0 1 4 5 8 9,2 3 6 7
+diagnostic,shape,plate40,rendered,plate40,10,0 1 4 5 8 9,2 3 6 7
+diagnostic,shape,plate80,rendered,plate80,10,0 1 4 5 8 9,2 3 6 7
+diagnostic,shape,fold45,rendered,fold45,5,0 2 4,1 3
+diagnostic,shape,fold90,rendered,fold90,5,0 2 4,1 3
+diagnostic,shape,fold120,rendered,fold120,5,0 2 4,1 3
